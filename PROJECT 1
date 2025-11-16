@@ -1,0 +1,37 @@
+import java.util.Scanner;
+
+class StudentDetails {
+
+    public static void displayStudent(String name, int age, String grade) {
+        System.out.println("\n--- Student Information ---");
+        System.out.println("Name  : " + name);
+        System.out.println("Age   : " + age);
+        System.out.println("Grade : " + grade);
+
+        if (age < 10) {
+            System.out.println("Category: Primary School");
+        } else if (age <= 15) {
+            System.out.println("Category: Middle School");
+        } else {
+            System.out.println("Category: High School");
+        }
+    }
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter Student Name: ");
+        String name = sc.nextLine();
+
+        System.out.print("Enter Age: ");
+        int age = sc.nextInt();
+
+        System.out.print("Enter Grade: ");
+        String grade = sc.next();  
+
+        displayStudent(name, age, grade);
+
+        sc.close();
+    }
+}
